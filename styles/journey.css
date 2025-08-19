@@ -1,0 +1,114 @@
+/* Fonts & Base */
+body {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  background: #fafafa;
+  color: #222;
+  line-height: 1.7;
+}
+
+h1, h2, blockquote {
+  font-family: 'Playfair Display', serif;
+}
+
+/* Hero */
+.hero {
+  height: 90vh;
+  background: url('../images/poppiehero2.jpeg') center/cover no-repeat;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-overlay {
+  background: rgba(0,0,0,0.55);
+  padding: 2rem;
+  text-align: center;
+  color: white;
+  border-radius: 1rem;
+  animation: fadeIn 2s ease-out;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin: auto;
+}
+
+/* Journey Container */
+.journey-container {
+  padding: 4rem 8%;
+}
+
+.journey-block {
+  margin-bottom: 5rem;
+}
+
+.journey-block h2 {
+  font-size: 2rem;
+  color: #7c1c2e;
+  margin-bottom: 1rem;
+  border-left: 4px solid #d4af37;
+  padding-left: 1rem;
+}
+
+.journey-video {
+  width: 100%;
+  margin: 2rem 0;
+  border-radius: 1rem;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* Galleries */
+.image-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin: 2rem 0;
+}
+
+.image-gallery img {
+  width: 100%;
+  border-radius: 1rem;
+  transition: transform 0.3s;
+  cursor: pointer;
+}
+
+.image-gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* Quotes */
+blockquote {
+  background: #f8f4f4;
+  border-left: 6px solid #7c1c2e;
+  padding: 1rem 1.5rem;
+  font-style: italic;
+  color: #444;
+  margin: 2rem 0;
+  border-radius: 0.5rem;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.8s ease;
+}
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
